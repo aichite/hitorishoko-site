@@ -1,3 +1,3 @@
 # ひとり書庫のHP
 
-https://hitorishoko.com/
+https://aichite.github.io/hitorishoko-site/
